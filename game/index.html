@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17272c"><title>Covenant of Ashes · An oath endures</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css"></head>
+<body>
+<div id="app">
+<header class="masthead"><button class="wordmark" data-do="home"><span class="seal">♜</span><span>COVENANT <small>OF</small> ASHES<em>A TACTICAL CHRONICLE</em></span></button><nav id="topnav"></nav><div id="global-tools"><button data-do="help" title="How to play (H)">? <span>Field guide</span></button><button data-do="mute" id="mute" title="Mute (N)">♫ <span>Sound on</span></button></div></header>
+<main id="stage"><div id="battle-shell"><section id="battle-head"></section><div class="battle-layout"><section class="field"><div id="field-label"></div><canvas id="battlefield" aria-label="Isometric tactics battlefield. Use arrow keys to move the cursor and Enter to select." tabindex="0"></canvas><div id="terrain-tip"></div><div id="battle-legend"><span><i class="teal"></i> Movement</span><span><i class="amber"></i> Attack reach</span><span>↑ Elevation · ◇ Cover</span></div></section><aside id="sidebar"></aside></div><section id="battle-foot"></section></div><section id="screen"></section></main>
+<footer><span>AN OATH IS A SMALL FIRE IN A VERY DARK WORLD.</span><span id="seed-label"></span><span>OFFLINE · ORIGINAL SCORE & ART</span></footer>
+</div>
+<dialog id="modal"><div id="modal-body"></div><button class="modal-close" data-do="close" aria-label="Close">×</button></dialog>
+<script type="module" src="./src/ui.js"></script>
+</body></html>
